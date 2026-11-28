@@ -1,0 +1,76 @@
+/* ---- Glass body ------------------------------------------------------ */
+.lg-dock-bg {
+    background-gradient-direction: vertical;
+    background-gradient-start: rgba(255, 255, 255, 0.33);
+    background-gradient-end: rgba(255, 255, 255, 0.12);
+    border: 1px solid rgba(255, 255, 255, 0.26);
+    border-top-color: rgba(255, 255, 255, 0.60);
+    border-bottom-color: rgba(255, 255, 255, 0.10);
+    box-shadow: 0 16px 38px rgba(0, 0, 0, 0.40),
+                inset 0 1px 0 rgba(255, 255, 255, 0.50),
+                inset 0 -12px 24px rgba(255, 255, 255, 0.05);
+}
+
+/* Specular highlight along the top half */
+.lg-dock-sheen {
+    background-gradient-direction: vertical;
+    background-gradient-start: rgba(255, 255, 255, 0.22);
+    background-gradient-end: rgba(255, 255, 255, 0.0);
+}
+
+/* Soft light that follows the pointer ("liquid" lens) */
+.lg-dock-glow {
+    background-gradient-direction: radial;
+    background-gradient-start: rgba(255, 255, 255, 0.34);
+    background-gradient-end: rgba(255, 255, 255, 0.0);
+}
+
+/* ---- Items ----------------------------------------------------------- */
+.lg-dock-item {
+    padding: 0;
+    margin: 0;
+    border: 0;
+    background-color: transparent;
+}
+.lg-dock-item StIcon {
+    icon-shadow: 0 4px 8px rgba(0, 0, 0, 0.35);
+}
+
+.lg-dock-apps-button {
+    background-gradient-direction: vertical;
+    background-gradient-start: rgba(255, 255, 255, 0.40);
+    background-gradient-end: rgba(255, 255, 255, 0.14);
+    border: 1px solid rgba(255, 255, 255, 0.40);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.5);
+}
+.lg-dock-apps-button:checked {
+    background-gradient-start: rgba(255, 255, 255, 0.70);
+    background-gradient-end: rgba(255, 255, 255, 0.32);
+    border: 1px solid rgba(255, 255, 255, 0.70);
+}
+.lg-dock-apps-button StIcon {
+    color: white;
+    icon-shadow: 0 2px 4px rgba(0, 0, 0, 0.35);
+}
+
+.lg-dock-dot {
+    background-color: rgba(255, 255, 255, 0.95);
+    border-radius: 99px;
+    box-shadow: 0 0 5px rgba(255, 255, 255, 0.85);
+}
+
+.lg-dock-sep {
+    background-color: rgba(255, 255, 255, 0.32);
+    border-radius: 2px;
+}
+
+/* ---- Tooltip --------------------------------------------------------- */
+.lg-dock-label {
+    background-color: rgba(28, 28, 34, 0.74);
+    color: white;
+    font-weight: 600;
+    padding: 4px 12px;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.35);
+}

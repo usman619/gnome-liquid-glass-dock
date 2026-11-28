@@ -1,0 +1,15 @@
+{
+  "uuid": "liquid-glass-dock@local",
+  "name": "Liquid Glass Dock",
+  "description": "A floating, translucent \"liquid glass\" dock with macOS-style spring magnification, launch bounce, running indicators and a hover glow.",
+  "shell-version": [
+    "45",
+    "46",
+    "47",
+    "48",
+    "49",
+    "50"
+  ],
+  "settings-schema": "org.gnome.shell.extensions.liquid-glass-dock",
+  "version": 2
+}

@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.liquid-glass-dock"
+          path="/org/gnome/shell/extensions/liquid-glass-dock/">
+    <key name="icon-size" type="i">
+      <default>56</default>
+      <range min="32" max="96"/>
+      <summary>Icon size</summary>
+    </key>
+    <key name="magnification" type="d">
+      <default>1.75</default>
+      <range min="1.0" max="2.5"/>
+      <summary>Maximum magnification factor on hover</summary>
+    </key>
+    <key name="spread" type="i">
+      <default>70</default>
+      <range min="30" max="160"/>
+      <summary>How many neighbouring icons are affected by the magnification</summary>
+    </key>
+    <key name="bottom-margin" type="i">
+      <default>10</default>
+      <range min="0" max="80"/>
+      <summary>Distance from the bottom screen edge</summary>
+    </key>
+    <key name="glass-opacity" type="i">
+      <default>22</default>
+      <range min="0" max="100"/>
+      <summary>Glass whiteness (0-100)</summary>
+    </key>
+    <key name="show-running-apps" type="b">
+      <default>true</default>
+      <summary>Show running apps that are not pinned</summary>
+    </key>
+    <key name="show-apps-button" type="b">
+      <default>true</default>
+      <summary>Show the "Show Applications" button</summary>
+    </key>
+    <key name="visibility" type="s">
+      <default>'always'</default>
+      <choices>
+        <choice value="always"/>
+        <choice value="smart"/>
+        <choice value="autohide"/>
+      </choices>
+      <summary>When the dock is visible: always, smart (hide when a window overlaps) or autohide</summary>
+    </key>
+    <key name="hide-in-fullscreen" type="b">
+      <default>true</default>
+      <summary>Hide the dock when an application is fullscreen</summary>
+    </key>
+    <key name="show-trash" type="b">
+      <default>true</default>
+      <summary>Show the Trash at the end of the dock</summary>
+    </key>
+    <key name="replace-overview-dash" type="b">
+      <default>true</default>
+      <summary>Replace GNOME's Overview dash with this dock</summary>
+    </key>
+    <key name="tint-color" type="s">
+      <default>'rgb(255,255,255)'</default>
+      <summary>Glass tint colour</summary>
+    </key>
+    <key name="corner-radius" type="i">
+      <default>50</default>
+      <range min="10" max="80"/>
+      <summary>Corner radius as a percentage of the icon size</summary>
+    </key>
+    <key name="icon-spacing" type="i">
+      <default>8</default>
+      <range min="0" max="30"/>
+      <summary>Space between icons in pixels</summary>
+    </key>
+    <key name="indicator-style" type="s">
+      <default>'dot'</default>
+      <choices>
+        <choice value="dot"/>
+        <choice value="pill"/>
+        <choice value="none"/>
+      </choices>
+      <summary>Style of the running-app indicator</summary>
+    </key>
+    <key name="show-labels" type="b">
+      <default>true</default>
+      <summary>Show the app name tooltip on hover</summary>
+    </key>
+    <key name="bounce-on-launch" type="b">
+      <default>true</default>
+      <summary>Bounce the icon while an app is launching</summary>
+    </key>
+    <key name="hide-delay" type="i">
+      <default>450</default>
+      <range min="0" max="3000"/>
+      <summary>Delay in milliseconds before an auto-hide dock slides away</summary>
+    </key>
+    <key name="animation-speed" type="i">
+      <default>100</default>
+      <range min="25" max="300"/>
+      <summary>Animation speed in percent</summary>
+    </key>
+    <key name="blur-mode" type="s">
+      <default>'off'</default>
+      <choices>
+        <choice value="off"/>
+        <choice value="wallpaper"/>
+        <choice value="behind"/>
+      </choices>
+      <summary>Blur style: off, blurred wallpaper with rounded corners, or blur of everything behind (rectangular)</summary>
+    </key>
+    <key name="reserve-space" type="b">
+      <default>true</default>
+      <summary>Keep maximised windows above the dock (only when the dock is always visible)</summary>
+    </key>
+    <key name="drag-to-unpin" type="b">
+      <default>true</default>
+      <summary>Dropping a pinned icon well above the dock unpins it</summary>
+    </key>
+  </schema>
+</schemalist>
